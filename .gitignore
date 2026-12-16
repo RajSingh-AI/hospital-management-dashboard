@@ -1,0 +1,17 @@
+# Secrets — NEVER commit this. Contains DB credentials and API keys.
+.env
+.env.local
+.env.production
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
